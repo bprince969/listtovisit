@@ -1,0 +1,8 @@
+{
+  "to": "abc123@leads.proptech-os.test",
+  "from": "leads@99acres.com",
+  "subject": "New lead for Lakeview Residences, Hinjewadi",
+  "text": "You have received a new lead.\n\nName: Rahul Sharma\nMobile Number: +91 98765 43210\nEmail: rahul.sharma@example.com\nProject Name: Lakeview Residences\nBudget: 85L - 1.2Cr\n\nThis lead was generated via 99acres.com",
+  "html": null,
+  "messageId": "99acres-fixture-1"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@pt/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=../../.env src/server.ts",
+    "start": "tsx --env-file=../../.env src/server.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@fastify/formbody": "^8.0.2",
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/rate-limit": "^10.2.1",
+    "@pt/app": "*",
+    "@pt/core": "*",
+    "@pt/db": "*",
+    "@pt/integrations": "*",
+    "fastify": "^5.2.0",
+    "ioredis": "^5.4.2",
+    "zod": "^3.24.1"
+  }
+}

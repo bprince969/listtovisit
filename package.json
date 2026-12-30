@@ -1,0 +1,35 @@
+{
+  "name": "proptech-os",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:generate": "npm run generate --workspace=@pt/db",
+    "db:migrate": "npm run migrate --workspace=@pt/db",
+    "seed": "tsx --env-file=.env scripts/seed.ts",
+    "seed:leads": "tsx --env-file=.env scripts/seed-leads.ts",
+    "build": "npm run build --workspace=@pt/web",
+    "start": "concurrently --kill-others-on-fail -n api,workers,web \"npm run start --workspace=@pt/api\" \"npm run start --workspace=@pt/workers\" \"npm run start --workspace=@pt/web\"",
+    "dev": "concurrently -n api,workers,web -c blue,green,magenta \"npm run dev --workspace=@pt/api\" \"npm run dev --workspace=@pt/workers\" \"npm run dev --workspace=@pt/web\"",
+    "copy:from-postgres": "tsx --env-file=.env scripts/copy-from-postgres.ts",
+    "db:start:local": "mysqld --datadir=$PWD/.localdata/mysql --port=3307 --socket=/tmp/proptech-mysql.sock --mysqlx=OFF --bind-address=127.0.0.1 --max-allowed-packet=256M"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "concurrently": "^9.1.2",
+    "dotenv": "^16.4.7",
+    "postgres": "^3.4.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

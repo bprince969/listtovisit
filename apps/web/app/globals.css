@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: theme("colors.slate.300") transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: theme("colors.slate.300");
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  /* Surfaces */
+  .card {
+    @apply bg-white border border-slate-200/80 rounded-2xl shadow-card;
+  }
+
+  .card-interactive {
+    @apply card transition-all duration-150 hover:shadow-card-hover hover:border-slate-300/80;
+  }
+
+  /* Page scaffolding */
+  .page-title {
+    @apply text-xl sm:text-2xl font-semibold tracking-tight text-slate-900;
+  }
+
+  .page-subtitle {
+    @apply text-sm text-slate-500 mt-1;
+  }
+
+  .section-title {
+    @apply text-sm font-semibold text-slate-900 tracking-tight;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg text-sm font-medium whitespace-nowrap transition-all duration-150 disabled:opacity-50 disabled:pointer-events-none select-none;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 text-white px-3.5 py-2 shadow-sm shadow-brand-600/20 hover:bg-brand-500 active:bg-brand-700;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white text-slate-700 border border-slate-200 px-3.5 py-2 hover:bg-slate-50 hover:border-slate-300 active:bg-slate-100;
+  }
+
+  .btn-ghost {
+    @apply btn text-slate-500 hover:text-slate-900 hover:bg-slate-100 px-3 py-1.5 active:bg-slate-200;
+  }
+
+  .btn-danger {
+    @apply btn bg-rose-600 text-white px-3.5 py-2 hover:bg-rose-500 active:bg-rose-700;
+  }
+
+  .btn-danger-ghost {
+    @apply btn text-rose-600 hover:bg-rose-50 px-3 py-1.5;
+  }
+
+  .btn-sm {
+    @apply px-2.5 py-1.5 text-xs;
+  }
+
+  /* Form fields */
+  .field {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-brand-500/25 focus:border-brand-500 disabled:bg-slate-50 disabled:text-slate-400;
+  }
+
+  .field-label {
+    @apply block text-xs font-medium text-slate-600 mb-1.5;
+  }
+
+  .checkbox {
+    @apply h-4 w-4 rounded border-slate-300 text-brand-600 focus:ring-2 focus:ring-brand-500/25 focus:ring-offset-0;
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium leading-4;
+  }
+
+  /* Misc */
+  .divider {
+    @apply border-t border-slate-200/80;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden bg-slate-200/70 rounded-lg;
+  }
+
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/60 to-transparent;
+  }
+
+  .link {
+    @apply text-brand-600 hover:text-brand-700 font-medium;
+  }
+
+  .kbd {
+    @apply inline-flex items-center justify-center rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-medium text-slate-500;
+  }
+}

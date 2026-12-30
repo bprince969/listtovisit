@@ -1,0 +1,8 @@
+{
+  "to": "abc123@leads.proptech-os.test",
+  "from": "alerts@housing.com",
+  "subject": "New enquiry received",
+  "text": "Hi Broker,\n\nContact Number: 8800012345\nCustomer Name: Amit Verma\nProperty: Lakeview Residences\nEmail Id: amit.verma@example.com\n\nRegards,\nHousing.com Team",
+  "html": null,
+  "messageId": "housing-fixture-1"
+}

@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "sourceMap": true,
+    "isolatedModules": true,
+    "baseUrl": ".",
+    "paths": {
+      "@pt/db": ["packages/db/src/index.ts"],
+      "@pt/db/*": ["packages/db/src/*"],
+      "@pt/core": ["packages/core/src/index.ts"],
+      "@pt/core/*": ["packages/core/src/*"],
+      "@pt/integrations": ["packages/integrations/src/index.ts"],
+      "@pt/integrations/*": ["packages/integrations/src/*"],
+      "@pt/app": ["packages/app/src/index.ts"],
+      "@pt/app/*": ["packages/app/src/*"]
+    }
+  }
+}

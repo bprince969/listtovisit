@@ -1,0 +1,8 @@
+{
+  "to": "abc123@leads.proptech-os.test",
+  "from": "notifications@magicbricks.com",
+  "subject": "You have a new buyer lead",
+  "text": null,
+  "html": "<html><body><table><tr><td>Name:</td><td>Priya Nair</td></tr><tr><td>Mobile No:</td><td>9123456789</td></tr><tr><td>Email Id:</td><td>priya.nair@example.com</td></tr><tr><td>Property Name:</td><td>Lakeview Residences</td></tr></table></body></html>",
+  "messageId": "magicbricks-fixture-1"
+}
